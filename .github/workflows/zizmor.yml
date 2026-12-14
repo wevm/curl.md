@@ -24,4 +24,4 @@ jobs:
           persist-credentials: false
 
       - name: Run zizmor
-        uses: wevm/actions/vendor/zizmorcore/zizmor-action/v0.5.4@b518cf981b50a4c745a8b7335fc693f34b108a75
+        uses: wevm/actions/vendor/zizmorcore/zizmor-action/v0.5.4@a48ae01b0813ecd847b1edfaaff27c7271c9a6fb
